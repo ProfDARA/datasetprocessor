@@ -41,6 +41,7 @@ Pemisah kolom bawaan adalah koma. Jika CSV Anda memakai titik koma, ubah baris `
 | 9 | **Notebook 9 - Data Quality Audit** | Memeriksa nilai kosong, duplikat, dan nilai yang tidak sesuai aturan. |
 | 10 | **Notebook 10 - Fuzzy Match** | Mencari nama yang ejaannya mirip untuk diperiksa. |
 | 11 | **Notebook 11 - Large CSV** | Mengolah CSV besar per bagian agar lebih hemat memori. |
+| 12 | **Notebook 12 - Tambah Kolom dari ID** | Menambahkan kolom dari CSV kedua ke CSV utama saat nilai ID cocok. |
 
 ## Contoh alur kerja: gabungkan lalu pilih kolom
 
@@ -68,6 +69,10 @@ Notebook 10 menghasilkan daftar kandidat untuk ditinjau; notebook ini tidak mene
 ### Mengolah CSV besar
 
 Notebook 11 membaca file sedikit demi sedikit sesuai `Ukuran_Bagian`. Jika file hasil dengan nama yang sama sudah ada, notebook akan berhenti. Ganti `Output_CSV`, atau atur `Timpa_File_Output = True` jika file lama memang boleh diganti.
+
+### Menambahkan kolom berdasarkan ID
+
+Notebook 12 mengambil semua kolom non-ID dari CSV kedua, atau hanya kolom yang Anda pilih, lalu menambahkannya ke CSV utama pada ID yang cocok. Atur dua nama file, nama kolom ID di masing-masing file, dan `Jenis_Gabung` di bagian pengaturan. Secara bawaan, kolom ID pada CSV penambah harus unik agar satu baris utama tidak berkembang menjadi beberapa baris.
 
 ## Paket yang digunakan
 
